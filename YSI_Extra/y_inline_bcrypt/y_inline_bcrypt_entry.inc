@@ -138,6 +138,7 @@ stock bool:BCrypt_CheckInline(const password[], const hash[], Func:cb<i>)
 	default:
 		return false;
 	}
+	return false;
 }
 
 stock BCrypt_HashInline(const password[], cost = 12, {F@_@s, F@_@si}:cb, tag = tagof (cb))
@@ -154,5 +155,5 @@ stock BCrypt_HashInline(const password[], cost = 12, {F@_@s, F@_@si}:cb, tag = t
 	default:
 		return 0;
 	}
+	return 0;
 }
-
